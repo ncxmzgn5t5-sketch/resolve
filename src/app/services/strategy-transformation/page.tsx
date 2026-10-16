@@ -89,6 +89,23 @@ export default function StrategyTransformationPage() {
         </div>
       </section>
 
+      <section
+        id="technology-solutions"
+        className="mt-10 rounded-[1.75rem] border border-[var(--border-soft)] bg-[color:var(--surface-card)] p-7"
+      >
+        <h2 className="text-2xl font-semibold text-[color:var(--text-strong)]">Technology solutions</h2>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-[color:var(--text-body)]">
+          We build workflow automation, system integrations (including LHDN
+          MyInvois) and AI-enabled tools for your team. See the full list of
+          what we build.
+        </p>
+        <div className="mt-5">
+          <Link href="/services/strategy-transformation/technology-solutions" className="btn-secondary">
+            See Technology Solutions
+          </Link>
+        </div>
+      </section>
+
       <section className="mt-10 rounded-[2rem] bg-[color:var(--surface-dark)] px-6 py-10 text-stone-50 sm:px-8">
         <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
           <div className="max-w-2xl">

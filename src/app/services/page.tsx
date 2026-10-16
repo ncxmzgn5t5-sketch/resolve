@@ -7,7 +7,7 @@ const serviceCards = [
     summary:
       "Turning strategic intent into operational reality with measurable performance uplift.",
     href: "/services/strategy-transformation",
-    points: ["Strategy advisory", "Governance", "Change leadership"],
+    points: ["Strategy advisory", "Governance", "Change leadership", "Technology solutions"],
   },
   {
     title: "Capability Development & Corporate Training",

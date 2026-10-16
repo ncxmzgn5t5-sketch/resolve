@@ -6,7 +6,7 @@ const serviceHighlights = [
   {
     title: "Strategy & Transformation",
     description:
-      "Turn strategic intent into operational reality through advisory, governance, and change leadership support.",
+      "Turn strategic intent into operational reality through advisory, governance, change leadership, and technology solutions such as workflow automation.",
     href: "/services/strategy-transformation",
   },
   {
